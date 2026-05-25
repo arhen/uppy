@@ -56,7 +56,7 @@
     "request": "2.85.0",
     "serialize-error": "^2.1.0",
     "tus-js-client": "^1.8.0-0",
-    "uuid": "2.0.2",
+    "uuid": "14.0.0",
     "validator": "^9.0.0",
     "ws": "1.1.5"
   },
